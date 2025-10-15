@@ -29,7 +29,7 @@ namespace negocio
                     //aux.Categoria = new Categoria();
                     //aux.Categoria.IdCategoria = (int)datos.Lector["IdCategoria"];
                     //aux.Marca = new Marca();
-                    //aux.Marca.IdMarca = (int)datos.Lector["IdMarca"];
+                   // aux.Marca.IdMarca = (int)datos.Lector["IdMarca"];
                     aux.Precio = (decimal)datos.Lector["Precio"];
 
                     aux.Imagenes = listarImagenes(aux.Id);

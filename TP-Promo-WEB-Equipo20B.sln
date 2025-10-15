@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dominio", "dominio\Dominio.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Negocio", "negocio\Negocio.csproj", "{A387E0CC-1272-4EAE-8D0B-DBA39B8274E5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api negocio", "Api negocio\Api negocio.csproj", "{421C4A26-00CB-416E-961C-5B3C27D3AA10}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{A387E0CC-1272-4EAE-8D0B-DBA39B8274E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A387E0CC-1272-4EAE-8D0B-DBA39B8274E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A387E0CC-1272-4EAE-8D0B-DBA39B8274E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{421C4A26-00CB-416E-961C-5B3C27D3AA10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{421C4A26-00CB-416E-961C-5B3C27D3AA10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{421C4A26-00CB-416E-961C-5B3C27D3AA10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{421C4A26-00CB-416E-961C-5B3C27D3AA10}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
