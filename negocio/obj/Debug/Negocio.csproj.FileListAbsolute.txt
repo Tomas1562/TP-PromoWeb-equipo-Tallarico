@@ -1,0 +1,11 @@
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\negocio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\negocio.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\dominio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\dominio.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\obj\Debug\Negocio.csproj.CopyComplete
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\obj\Debug\negocio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\negocio\obj\Debug\negocio.pdb

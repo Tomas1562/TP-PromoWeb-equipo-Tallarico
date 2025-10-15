@@ -1,0 +1,9 @@
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\bin\Debug\dominio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\bin\Debug\dominio.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\obj\Debug\Dominio.csproj.CopyComplete
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\obj\Debug\dominio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\dominio\obj\Debug\dominio.pdb

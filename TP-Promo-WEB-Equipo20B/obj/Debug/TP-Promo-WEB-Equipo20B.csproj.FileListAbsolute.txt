@@ -1,0 +1,14 @@
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\TP-Promo-WEB-Equipo20B.dll.config
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\TP-Promo-WEB-Equipo20B.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\TP-Promo-WEB-Equipo20B.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\dominio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\negocio.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\dominio.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\negocio.pdb
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\obj\Debug\TP-Promo-WEB-Equipo20B.csproj.AssemblyReference.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\obj\Debug\TP-Promo-WEB-Equipo20B.csproj.CoreCompileInputs.cache
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\obj\Debug\TP-Promo-WEB-Equipo20B.csproj.CopyComplete
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\obj\Debug\TP-Promo-WEB-Equipo20B.dll
+C:\SQL2022\TP-PromoWeb-equipo-Tallarico\TP-Promo-WEB-Equipo20B\obj\Debug\TP-Promo-WEB-Equipo20B.pdb
